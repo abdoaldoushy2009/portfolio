@@ -5,6 +5,7 @@
   var targets = document.querySelectorAll('.section__head, .card, .rows, .split, .prose');
 
   if (reduce || !('IntersectionObserver' in window)) {
+    document.documentElement.classList.remove('js');
     return;
   }
 
