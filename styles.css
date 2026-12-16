@@ -199,20 +199,18 @@ a{color:inherit;text-decoration:none}
 /* the medallion echoes the CV's circle */
 .hero__panel{display:flex;flex-direction:column;align-items:center;gap:26px}
 
-.medallion{
+.portrait{
+  margin:0;
   width:min(258px,64vw);
   aspect-ratio:1;
   border-radius:50%;
-  display:grid;
-  place-items:center;
+  overflow:hidden;
   border:1px solid rgba(0,183,255,.42);
   background:radial-gradient(circle at 50% 42%,rgba(0,183,255,.18),rgba(0,183,255,.02) 66%,transparent 72%);
-  font-family:var(--serif);
-  font-size:clamp(64px,11vw,96px);
-  color:var(--text);
-  letter-spacing:.02em;
   box-shadow:0 0 90px rgba(0,183,255,.10);
 }
+
+.portrait img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 12%}
 
 .facts{
   width:100%;
@@ -584,7 +582,7 @@ a{color:inherit;text-decoration:none}
 @media (max-width:900px){
   .hero{grid-template-columns:1fr;gap:40px}
   .hero__panel{flex-direction:row;align-items:center;gap:24px}
-  .medallion{width:min(180px,38vw);flex:none;font-size:clamp(48px,9vw,72px)}
+  .portrait{width:min(180px,38vw);flex:none}
   .facts{flex:1;min-width:0}
   .facts div{flex-direction:column;align-items:flex-start;gap:2px}
   .facts dd{text-align:left}
@@ -620,7 +618,7 @@ a{color:inherit;text-decoration:none}
   .hero__actions{flex-direction:column;align-items:stretch}
   .hero__actions .btn{width:100%}
   .hero__panel{flex-direction:column;align-items:stretch;gap:20px}
-  .medallion{width:148px;align-self:center}
+  .portrait{width:150px;align-self:center}
   .project__body{padding:20px}
   .project__links .btn{flex:1}
 }
