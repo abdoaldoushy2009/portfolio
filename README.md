@@ -1,17 +1,22 @@
-# Portfolio — Abdalrahman Aldoushy
+# Portfolio — Abdalrahman Mahdy
 
-A single-page personal site: plain HTML, CSS and JavaScript. No framework, no build step, no dependencies.
+الموقع الشخصي: صفحة واحدة بالعربية (RTL)، مبنية بـ HTML و CSS و JavaScript فقط. لا إطار عمل، ولا خطوة بناء، ولا اعتماديات.
 
 ```
-index.html    markup and content
-styles.css    all styling
-script.js     lightbox, copy-address, scroll reveal (all progressive enhancement)
-favicon.svg   AA monogram
-assets/       project screenshots, share card, touch icon
-robots.txt    crawl rules
-sitemap.xml   one URL, for search engines
+index.html      الصفحة كاملة: التعريف، لوحة الشغل، عني، تواصل (CSS و JS داخلها)
+assets/         صور المشروعين، الصورة الشخصية، بطاقة المشاركة، أيقونة اللمس
+favicon.svg     حرفان AA
+robots.txt      قواعد الزحف
+sitemap.xml     رابط واحد لمحركات البحث
+film.html       نسخة قديمة محفوظة للتاريخ، غير مرتبطة من الموقع
+preview2.html   مسودة قديمة محفوظة للتاريخ
 ```
 
-Open `index.html` in a browser, or serve the folder with any static server.
+افتح `index.html` في المتصفح، أو قدّم المجلد بأي سيرفر ثابت.
 
-Live at https://abdoaldoushy2009.github.io/portfolio/
+يعمل على https://abdoaldoushy2009.github.io/portfolio/
+
+## ملاحظات
+
+- صور الشهادات مستضافة على مرفقات GitHub، وليست داخل المستودع.
+- لوحة الشغل تثبت أثناء المرّر وتتبدّل شرائحها؛ ومع `prefers-reduced-motion` تصبح قائمة عادية.

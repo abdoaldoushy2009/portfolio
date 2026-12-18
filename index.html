@@ -1,315 +1,365 @@
 <!doctype html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Abdalrahman Aldoushy — student building for the web</title>
-<meta name="description" content="Abdalrahman Aldoushy, 17, Assiut, Egypt. A 79-second film about one morning, then the work behind it: two apps that run live and fourteen finished certificates. Open to internships and junior work.">
+<title>عبدالرحمن مهدي · طالب بيبني تطبيقات ويب</title>
+<meta name="description" content="عبدالرحمن مهدي، ١٧ سنة، في الصف العاشر بأسيوط. تطبيقان منشوران يعملان الآن، وأربع عشرة شهادة مجانية خلفهما.">
 <link rel="canonical" href="https://abdoaldoushy2009.github.io/portfolio/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#f7f4ee">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Abdalrahman Aldoushy — student building for the web">
-<meta property="og:description" content="A 79-second film about one morning, then the work behind it. Two apps that run live, fourteen certificates, open to internships.">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:title" content="عبدالرحمن مهدي · طالب بيبني تطبيقات ويب">
+<meta property="og:description" content="تطبيقان منشوران يعملان الآن، وأربع عشرة شهادة مجانية خلفهما.">
 <meta property="og:url" content="https://abdoaldoushy2009.github.io/portfolio/">
-<meta property="og:image" content="https://abdoaldoushy2009.github.io/portfolio/assets/poster.jpg">
+<meta property="og:image" content="https://abdoaldoushy2009.github.io/portfolio/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Abdalrahman Aldoushy","url":"https://abdoaldoushy2009.github.io/portfolio/","image":"https://abdoaldoushy2009.github.io/portfolio/assets/portrait.webp","jobTitle":"Student","address":{"@type":"PostalAddress","addressLocality":"Assiut","addressCountry":"EG"},"sameAs":["https://github.com/abdoaldoushy2009","https://www.linkedin.com/in/abdalrahman-aldoushy-5b1a47333","https://www.chess.com/member/ald0ushy"]}
+{"@context":"https://schema.org","@type":"Person","name":"عبدالرحمن مهدي","alternateName":"Abdalrahman Mahdy","url":"https://abdoaldoushy2009.github.io/portfolio/","image":"https://abdoaldoushy2009.github.io/portfolio/assets/portrait.webp","jobTitle":"Student","address":{"@type":"PostalAddress","addressLocality":"Assiut","addressCountry":"EG"},"sameAs":["https://github.com/abdoaldoushy2009","https://www.linkedin.com/in/abdalrahman-aldoushy-5b1a47333","https://www.chess.com/member/ald0ushy"]}
 </script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#04080c; --bg2:#070d12; --line:rgba(255,255,255,.10);
-    --ink:#e8f2f7; --body:#b8c6cd; --muted:#7d919b;
-    --cyan:#00b7ff; --cyan-soft:rgba(0,183,255,.45);
-    --serif:'Iowan Old Style','Palatino Linotype',Palatino,Georgia,'Times New Roman',serif;
-    --sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
-    --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    --paper:#f7f4ee; --ink:#15120e; --body:#413a31; --muted:#7c7367;
+    --line:#e0d8ca; --accent:#ad4523; --accent-d:#f09159;
+    --hdr:58px;
+    --board:#14120f; --board-2:#1c1915; --cream:#f3ede2; --cream-dim:#a89f92;
+    --display:"Alexandria","IBM Plex Sans Arabic",system-ui,sans-serif;
+    --sans:"IBM Plex Sans Arabic",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;
+    --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
   }
   *{box-sizing:border-box}
   html{-webkit-text-size-adjust:100%}
+  @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
   body{
-    margin:0;background:var(--bg);color:var(--body);
-    font-family:var(--sans);font-size:16px;line-height:1.65;
-    -webkit-font-smoothing:antialiased;
+    margin:0;background:var(--paper);color:var(--body);
+    font-family:var(--sans);font-size:17px;font-weight:400;line-height:1.95;
+    -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;
   }
-  a{color:inherit;text-decoration:none}
-  h1,h2,h3{font-family:var(--serif);font-weight:400;color:var(--ink);margin:0;line-height:1.05;letter-spacing:-.01em}
-  em{font-style:italic;color:#bfe6f2}
-  .wrap{width:min(100% - 36px,1080px);margin:0 auto}
-  .lab{
-    font-family:var(--mono);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;
-    color:var(--muted);display:flex;align-items:center;gap:10px;margin:0 0 14px;
-  }
-  .lab::before{content:"";width:22px;height:1px;background:var(--cyan);opacity:.8;flex:none}
+  ::selection{background:var(--ink);color:var(--paper)}
+  a{color:inherit}
+  img{display:block;max-width:100%;height:auto}
+  h1,h2,h3{margin:0;font-family:var(--display);font-weight:700;color:var(--ink);letter-spacing:0}
+  p{margin:0}
+  .ltr{direction:ltr;unicode-bidi:isolate}
+  .wrap{width:100%;max-width:1080px;margin-inline:auto;padding-inline:22px}
+  @media (min-width:760px){.wrap{padding-inline:40px}}
+  a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:3px}
+  .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
-  /* top bar */
-  .bar{position:sticky;top:0;z-index:20;backdrop-filter:blur(10px);
-    background:rgba(4,8,12,.82);border-bottom:1px solid var(--line)}
-  .bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;
-    min-height:52px;padding:8px 0}
-  .bar .me{font-size:12.5px;letter-spacing:.02em;color:var(--ink);white-space:nowrap}
-  .bar nav{display:flex;gap:16px;font-family:var(--mono);font-size:10.5px;
-    letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-  .bar nav a:hover{color:var(--ink)}
-  .bar nav a.cta{color:var(--cyan)}
+  /* ---------- header ---------- */
+  .top{position:sticky;top:0;z-index:30;border-block-end:1px solid var(--line);
+    background:rgba(247,244,238,.9);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+  .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:58px}
+  .brand{font-family:var(--display);font-weight:600;font-size:16px;color:var(--ink);
+    text-decoration:none;white-space:nowrap}
+  .nav{display:flex;align-items:center;gap:14px;font-size:12.5px;font-weight:500;color:var(--muted)}
+  .nav a{text-decoration:none;padding-block:6px;border-block-end:1px solid transparent}
+  .nav a:hover{color:var(--ink);border-block-end-color:var(--accent)}
+  @media (min-width:760px){.nav{gap:24px;font-size:13px}}
+  @media (max-width:400px){.nav a.hide-s{display:none}}
 
-  /* hero */
-  .hero{padding:34px 0 8px}
-  .hero h1{font-size:clamp(2rem,6.6vw,3.5rem);max-width:24ch}
-  .hero .sub{margin:14px 0 0;max-width:52ch;font-size:14.5px;color:var(--body)}
+  /* ---------- hero ---------- */
+  .hero{padding-block:clamp(40px,7vw,88px) clamp(34px,5vw,64px)}
+  .eyebrow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-block-end:18px;
+    font-size:12.5px;font-weight:500;color:var(--muted)}
+  .eyebrow .dot{width:6px;height:6px;border-radius:50%;background:var(--accent);flex:none}
+  h1{font-size:clamp(2.15rem,8.4vw,4.6rem);line-height:1.16}
+  .lead{margin-block-start:clamp(14px,2.6vw,22px);max-width:34ch;
+    font-family:var(--display);font-weight:600;color:var(--ink);
+    font-size:clamp(1.18rem,3.6vw,1.62rem);line-height:1.62}
+  .lead em{font-style:normal;color:var(--accent)}
+  .intro{margin-block-start:clamp(16px,2.6vw,24px);max-width:52ch;font-size:16.5px;line-height:1.95}
+  .cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-block-start:clamp(24px,4vw,34px)}
+  .btn{display:inline-flex;align-items:center;min-height:46px;padding-inline:24px;border-radius:999px;
+    background:var(--ink);color:var(--paper);font-size:14px;font-weight:600;text-decoration:none;
+    transition:background .2s,transform .2s}
+  .btn:hover{background:var(--accent);transform:translateY(-1px)}
+  .plain{font-size:14px;font-weight:500;color:var(--ink);text-decoration:none;
+    border-block-end:1px solid var(--line);padding-block-end:2px}
+  .plain:hover{border-block-end-color:var(--accent);color:var(--accent)}
 
-  /* film */
-  .film{margin:26px 0 0}
-  .frame{
-    position:relative;aspect-ratio:16/9;background:#000;border:1px solid var(--line);
-    border-radius:6px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.55);
-    margin-inline:auto;max-height:47vh;width:100%;
-  }
-  @supports (height:47vh){
-    .frame{width:min(100%,calc(47vh * 16 / 9))}
-  }
-  .frame video{display:block;width:100%;height:100%;object-fit:cover;background:#000}
-  .cover{
-    position:absolute;inset:0;display:grid;place-items:center;cursor:pointer;
-    background:#000 center/cover no-repeat;border:0;padding:0;width:100%;
-  }
-  .cover::after{
-    content:"";position:absolute;inset:0;
-    background:radial-gradient(60% 60% at 50% 45%,rgba(0,0,0,.10),rgba(0,0,0,.55));
-    transition:opacity .2s;
-  }
-  .cover:hover::after{opacity:.75}
-  .play{
-    position:relative;z-index:2;display:grid;place-items:center;gap:10px;
-    width:78px;height:78px;border-radius:50%;
-    border:1px solid rgba(255,255,255,.55);background:rgba(4,8,12,.35);
-    backdrop-filter:blur(2px);
-  }
-  .play svg{width:22px;height:22px;margin-left:3px;fill:#fff}
-  .cover .cap{
-    position:absolute;z-index:2;left:0;right:0;bottom:14px;text-align:center;
-    font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;
-    color:rgba(255,255,255,.72);
-  }
-  .cover[hidden]{display:none}
-  .filmbits{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-top:12px}
-  .btn{
-    display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:0 18px;
-    border-radius:999px;border:1px solid transparent;background:var(--cyan);color:#031015;
-    font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;
-    cursor:pointer;
-  }
-  .btn.ghost{background:transparent;border-color:rgba(255,255,255,.20);color:var(--ink)}
-  .btn.ghost:hover{border-color:var(--cyan-soft)}
-  .btn:focus-visible,.cover:focus-visible,a:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
-  .meta{font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  .stats{display:flex;flex-wrap:wrap;gap:clamp(20px,5vw,52px);margin:clamp(30px,5vw,48px) 0 0;
+    padding-block-start:clamp(18px,3vw,26px);border-block-start:1px solid var(--line)}
+  .stats div{display:flex;flex-direction:column-reverse;gap:1px}
+  .stats dt{font-size:12.5px;color:var(--muted)}
+  .stats dd{margin:0;font-family:var(--display);font-weight:700;font-size:clamp(1.35rem,3.4vw,1.75rem);
+    color:var(--ink);line-height:1.25}
+  .hint{margin-block-start:clamp(26px,4vw,40px);display:flex;align-items:center;gap:9px;
+    font-size:13px;color:var(--muted)}
+  .hint svg{width:15px;height:15px;flex:none;stroke:var(--accent);fill:none;stroke-width:1.6}
+  @media (prefers-reduced-motion:no-preference){.hint svg{animation:nudge 2.4s ease-in-out infinite}}
+  @keyframes nudge{0%,100%{transform:translateY(0)}50%{transform:translateY(3px)}}
 
-  /* sections */
-  section{padding:56px 0}
-  section + section{border-top:1px solid var(--line)}
-  h2{font-size:clamp(1.6rem,4.4vw,2.5rem);max-width:24ch}
-  .lead{margin:12px 0 0;max-width:56ch;font-size:14.5px}
-
-  /* path */
-  .roads{display:grid;gap:16px;margin-top:28px;align-items:start}
-  .road{border:1px solid var(--line);border-radius:6px;padding:18px 18px 8px;background:var(--bg2)}
-  .road h3{font-size:1.25rem;margin-bottom:2px}
-  .road .tag{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-  .road ul{list-style:none;margin:12px 0 0;padding:0}
-  .road li{padding:9px 0;border-top:1px solid rgba(255,255,255,.06);font-size:13.5px;
-    display:flex;flex-wrap:wrap;gap:2px 8px;align-items:baseline}
-  .road li a{color:var(--ink);border-bottom:1px solid transparent}
-  .road li a:hover{border-color:var(--cyan-soft)}
-  .road li span{font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;color:var(--muted)}
-  .now{border-color:rgba(0,183,255,.35);background:linear-gradient(180deg,rgba(0,183,255,.06),rgba(0,183,255,.01))}
-  .now .tag{color:var(--cyan)}
-
-  /* work */
-  .cards{display:grid;gap:16px;margin-top:26px}
-  .card{border:1px solid var(--line);border-radius:6px;padding:18px;background:var(--bg2)}
-  .card .num{font-family:var(--mono);font-size:10px;letter-spacing:.16em;color:var(--muted)}
-  .card h3{font-size:1.4rem;margin:6px 0 8px}
-  .card p{margin:0 0 12px;font-size:13.5px}
-  .card .links{display:flex;gap:16px;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase}
-  .card .links a{color:var(--cyan)}
-  .tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
-  .tags i{font-style:normal;font-family:var(--mono);font-size:9.5px;letter-spacing:.1em;
-    text-transform:uppercase;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:3px 8px}
-
-  /* facts */
-  .facts{display:grid;grid-template-columns:1fr 1fr;gap:1px;margin-top:24px;background:var(--line);
-    border:1px solid var(--line);border-radius:6px;overflow:hidden}
-  .facts div{background:var(--bg);padding:14px 16px}
-  .facts dt{font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-  .facts dd{margin:4px 0 0;font-size:13.5px;color:var(--ink)}
-
-  /* contact */
-  .contact h2{font-size:clamp(1.8rem,5.6vw,3rem);max-width:20ch}
-  .contact .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-  .foot{border-top:1px solid var(--line);padding:22px 0 34px;font-family:var(--mono);
-    font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
-  .foot .wrap{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between}
-
-  @media (min-width:820px){
-    .hero{padding:46px 0 8px}
-    section{padding:78px 0}
-    .roads{grid-template-columns:1fr 1fr}
-    .roads > .road:nth-child(3){grid-column:1 / -1}
-    .cards{grid-template-columns:1fr 1fr}
-    .facts{grid-template-columns:repeat(4,1fr)}
-    .bar nav{gap:22px}
+  /* ---------- board ---------- */
+  .board{background:var(--paper)}
+  .board-panel{
+    position:relative;display:flex;flex-direction:column;
+    background:var(--board);color:var(--cream);border-radius:18px;overflow:hidden;
+    box-shadow:0 40px 70px -50px rgba(21,18,14,.9),0 1px 0 rgba(255,255,255,.05) inset;
   }
-  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+  .board-top{display:flex;align-items:center;justify-content:space-between;gap:14px;
+    padding:14px clamp(16px,3vw,28px);border-block-end:1px solid rgba(243,237,226,.12)}
+  .board-top h2{font-size:13.5px;font-weight:600;color:var(--cream);letter-spacing:0}
+  .board-top .meta{display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:11.5px;
+    color:var(--cream-dim);letter-spacing:.04em}
+  .board-top .meta b{color:var(--accent-d);font-weight:500}
+  .board-body{position:relative}
+  .slide{padding:clamp(18px,3.4vw,34px);display:flex;flex-direction:column;gap:clamp(12px,2vw,18px)}
+  .slide + .slide{border-block-start:1px solid rgba(243,237,226,.1)}
+  .kicker{font-size:11.5px;font-weight:500;color:var(--accent-d)}
+  .slide h3{font-size:clamp(1.18rem,3.2vw,1.6rem);line-height:1.35;color:var(--cream);font-weight:600}
+  .slide p{font-size:14.5px;line-height:1.9;color:#cfc6b8;max-width:56ch}
+  .links{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:13.5px;font-weight:500}
+  .links a{color:var(--cream);text-decoration:none;border-block-end:1px solid var(--accent-d);padding-block-end:2px}
+  .links a:hover{color:var(--accent-d)}
+  .links .arr{font-size:11px;color:var(--accent-d)}
+
+  .screen{position:relative;flex:1;min-height:0;display:flex;align-items:center;justify-content:center}
+  .screen img{max-width:100%;max-height:100%;border-radius:10px;
+    border:1px solid rgba(243,237,226,.14);background:#0a0a0b;
+    box-shadow:0 24px 50px -30px #000}
+  @media (min-width:720px){.screen img{height:100%;width:auto}}
+  @media (max-width:719px){.screen{flex:0 0 auto}.screen img{width:100%;height:auto}}
+
+  .wall{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:minmax(0,1fr);
+    gap:8px;flex:1;min-height:0}
+  @media (min-width:720px){.wall{grid-template-columns:repeat(5,1fr);gap:10px}}
+  .wall a{display:block;text-decoration:none;min-height:0;overflow:hidden;border-radius:4px}
+  .wall img{width:100%;height:100%;object-fit:cover;object-position:top center;
+    background:#fff;border:1px solid rgba(243,237,226,.16);border-radius:4px;
+    transition:transform .3s cubic-bezier(.2,.7,.3,1),border-color .3s}
+  .wall a:hover img{transform:translateY(-3px);border-color:var(--accent-d)}
+  .issuers{font-family:var(--mono);font-size:9.5px;line-height:1.8;color:var(--cream-dim);
+    letter-spacing:.02em;direction:ltr;text-align:center;unicode-bidi:isolate;margin:0}
+
+  .chess{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;
+    gap:clamp(10px,2vw,18px);text-align:center}
+  .marks{display:flex;justify-content:space-between;width:100%;max-width:560px;
+    font-family:var(--display);font-weight:700;
+    font-size:clamp(1.6rem,8.6vw,3.6rem);line-height:1;color:var(--accent-d);direction:ltr}
+  .chess p{max-width:44ch}
+
+  .progress{position:absolute;inset-inline:0;bottom:0;height:2px;background:rgba(243,237,226,.12)}
+  .progress i{display:block;height:100%;width:calc(var(--p,0) * 100%);background:var(--accent-d);
+    transition:width .12s linear}
+
+  /* board mode: sticky billboard that swaps slides as you scroll */
+  html.board-on .board{height:calc(100vh - var(--hdr) + (var(--n) - 1) * 80vh + 35vh);
+    height:calc(100svh - var(--hdr) + (var(--n) - 1) * 80svh + 35svh)}
+  html.board-on .board-sticky{position:sticky;top:var(--hdr);
+    height:calc(100vh - var(--hdr));height:calc(100svh - var(--hdr));
+    display:flex;align-items:center;padding-block:clamp(8px,2.2vh,22px)}
+  html.board-on .board-sticky .wrap{height:100%}
+  html.board-on .board-panel{height:100%;max-height:min(88svh,830px);width:100%}
+  html.board-on .board-body{flex:1;min-height:0}
+  html.board-on .slide{position:absolute;inset:0;opacity:0;visibility:hidden;
+    transform:translateY(16px);pointer-events:none;
+    transition:opacity .45s ease,transform .6s cubic-bezier(.2,.7,.3,1),visibility .45s}
+  html.board-on .slide[data-on]{opacity:1;visibility:visible;transform:none;pointer-events:auto}
+  html.board-on .slide{justify-content:space-between}
+  html.board-on .chess{flex:1;justify-content:center}
+  html.board-on .slide + .slide{border-block-start:0}
+  @media (prefers-reduced-motion:reduce){
+    html.board-on .slide{transition:none}
+  }
+
+  /* ---------- about ---------- */
+  .sec{border-block-start:1px solid var(--line);padding-block:clamp(40px,6.5vw,76px)}
+  .sec-grid{display:grid;gap:26px}
+  @media (min-width:900px){.sec-grid{grid-template-columns:150px minmax(0,1fr);gap:52px;align-items:start}
+    .rail{position:sticky;top:82px}}
+  .rail{display:flex;align-items:baseline;gap:9px;font-family:var(--mono);font-size:11px;
+    color:var(--muted);letter-spacing:.06em}
+  .rail b{font-weight:500;color:var(--accent)}
+  .rail span{font-family:var(--sans);font-size:12.5px}
+  h2.h{font-size:clamp(1.45rem,4vw,2rem);line-height:1.35;margin-block-end:18px;max-width:26ch}
+  .about{display:grid;gap:26px}
+  @media (min-width:720px){.about{grid-template-columns:minmax(0,1fr) 124px;gap:44px}}
+  .about p{font-size:16.5px;line-height:1.95;max-width:54ch;margin-block-end:16px}
+  .about p:last-of-type{margin-block-end:0}
+  .face{width:92px;border-radius:6px;border:1px solid var(--line)}
+  @media (min-width:720px){.face{width:124px}}
+  .facts{display:grid;grid-template-columns:1fr 1fr;gap:18px 24px;margin:28px 0 0;
+    padding-block-start:22px;border-block-start:1px solid var(--line)}
+  @media (min-width:640px){.facts{grid-template-columns:repeat(4,1fr)}}
+  .facts dt{font-size:11.5px;color:var(--muted)}
+  .facts dd{margin:4px 0 0;font-size:13.5px;color:var(--ink);font-weight:500}
+
+  /* ---------- contact ---------- */
+  .contact{border-block-start:1px solid var(--line);padding-block:clamp(44px,7vw,88px)}
+  .contact h2{font-size:clamp(1.7rem,5.4vw,2.6rem);line-height:1.3;margin-block-end:16px}
+  .mail{display:inline-block;font-family:var(--display);font-weight:600;color:var(--ink);
+    font-size:clamp(1.02rem,3vw,1.35rem);text-decoration:none;border-block-end:1px solid var(--accent);
+    padding-block-end:3px;word-break:break-word}
+  .mail:hover{color:var(--accent)}
+  .note{margin-block-start:12px;font-size:14.5px;color:var(--muted)}
+  .contact .row{display:flex;flex-wrap:wrap;gap:12px 22px;margin-block-start:26px;font-size:13.5px}
+
+  .foot{border-block-start:1px solid var(--line);padding-block:22px 44px}
+  .foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 18px;
+    font-size:11.5px;color:var(--muted)}
+
+  /* ---------- reveal (non-board content) ---------- */
+  @media (prefers-reduced-motion:no-preference){
+    html.js .reveal{opacity:0;transform:translateY(16px)}
+    html.js .reveal.in{opacity:1;transform:none;
+      transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.3,1)}
+  }
 </style>
 </head>
 <body>
 
-<div class="bar">
+<header class="top">
   <div class="wrap">
-    <a class="me" href="#top">Abdalrahman Aldoushy</a>
-    <nav>
-      <a href="#work">Work</a>
-      <a href="#path">Certificates</a>
-      <a class="cta" href="mailto:abdoaldoushy@gmail.com">Email</a>
+    <a class="brand" href="#top">عبدالرحمن مهدي</a>
+    <nav class="nav">
+      <a href="#work">لوحة الشغل</a>
+      <a href="#about" class="hide-s">عني</a>
+      <a href="#contact">تواصل</a>
     </nav>
   </div>
-</div>
+</header>
 
 <main id="top">
 
-  <div class="hero wrap">
-    <p class="lab">Assiut, Egypt · open to internships</p>
-    <h1>The morning I said yes, <em>and what came after.</em></h1>
-    <p class="sub">A 79-second film about one ordinary morning in Assiut. Below it: the two things I built, the fourteen certificates behind them, and who I am.</p>
-
-    <div class="film">
-      <div class="frame" id="frame">
-        <video id="film" playsinline preload="none" poster="assets/poster.jpg"
-               aria-label="The morning I said yes — a 79 second film">
-          <source src="assets/film.mp4" type="video/mp4">
-        </video>
-        <button class="cover" id="cover" style="background-image:url('assets/poster.jpg')"
-                aria-label="Play the film">
-          <span class="play" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
-          </span>
-          <span class="cap">79 seconds · with sound</span>
-        </button>
-      </div>
-      <div class="filmbits">
-        <button class="btn" id="replay" type="button">Play the film</button>
-        <span class="meta">79s · 1280×720 · sound</span>
-      </div>
-    </div>
-  </div>
-
-  <section id="path">
+  <section class="hero">
     <div class="wrap">
-      <p class="lab">The path</p>
-      <h2>Three roads, <em>one at a time.</em></h2>
-      <p class="lead">Fourteen courses finished between March 2025 and December 2026, grouped by the thing they taught me. Every one opens its certificate.</p>
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>أسيوط، مصر · الصف العاشر · ١٧ سنة</p>
+      <h1>عبدالرحمن مهدي</h1>
+      <p class="lead">أبني تطبيقات الويب، وأتعلّم بالطريقة الوحيدة التي تنفع: <em>أن أُكمل ما أبدأه.</em></p>
+      <p class="intro">تعلّمت البرمجة من كورسات مجانية خلّصتها واحدًا بعد الآخر، ومن تطبيقين بنيتهما ونشرتهما. الشهادات الأربع عشرة ليست الهدف، هي سجل الطريق.</p>
 
-      <div class="roads">
-
-        <div class="road">
-          <p class="tag">01 · the printed road</p>
-          <h3>Code and the web</h3>
-          <ul>
-            <li><a href="https://github.com/user-attachments/assets/95ace6cc-04e0-4c24-8f78-7d791949880d" target="_blank" rel="noopener">CS50x — Introduction to Computer Science</a> <span>Harvard · 2025</span></li>
-            <li><a href="https://github.com/user-attachments/assets/78bcdfbc-8cb8-4be5-bfe7-15b80df99fba" target="_blank" rel="noopener">Responsive Web Design</a> <span>freeCodeCamp · Mar 2025</span></li>
-            <li><a href="https://github.com/user-attachments/assets/b3f94e0d-6c97-44a6-a0f1-64123822b539" target="_blank" rel="noopener">Foundational C# with Microsoft</a> <span>freeCodeCamp · Oct 2025</span></li>
-            <li><a href="https://github.com/user-attachments/assets/93959a6b-396b-4a8b-b0a3-9211b50c09af" target="_blank" rel="noopener">Git &amp; GitHub</a> <span>Almdrasa · Dec 2026</span></li>
-            <li><a href="https://github.com/user-attachments/assets/c3ba0940-b120-4141-8259-5fa80edb1252" target="_blank" rel="noopener">Claude 101</a> <span>Anthropic · Oct 2026</span></li>
-            <li><a href="https://github.com/user-attachments/assets/344e10b9-82b5-4800-b9bd-a057a8d04faa" target="_blank" rel="noopener">Claude Code 101</a> <span>Anthropic · Oct 2026</span></li>
-            <li><a href="https://github.com/user-attachments/assets/77ac4656-e018-403b-b151-51198b3247e3" target="_blank" rel="noopener">Claude Platform 101</a> <span>Anthropic · Oct 2026</span></li>
-            <li><a href="https://github.com/user-attachments/assets/f0379eeb-20cd-47d6-a7ac-ffd009c2335f" target="_blank" rel="noopener">Claude Code in Action</a> <span>Anthropic · Oct 2026</span></li>
-            <li><a href="https://github.com/user-attachments/assets/d0ef5745-6556-411a-a781-c748c4a9ab24" target="_blank" rel="noopener">Introduction to Claude Cowork</a> <span>Anthropic · Oct 2026</span></li>
-          </ul>
-        </div>
-
-        <div class="road">
-          <p class="tag">02 · the wired road</p>
-          <h3>Networks and machines</h3>
-          <ul>
-            <li><a href="https://github.com/user-attachments/assets/ff64cc9e-b9a3-467a-8289-802c56b1cedc" target="_blank" rel="noopener">Introduction to Networking</a> <span>NVIDIA · Dec 2026</span></li>
-            <li><a href="https://github.com/user-attachments/assets/0a1f09b8-74a4-4451-9ed2-180db3337e0d" target="_blank" rel="noopener">Introduction to Data Science</a> <span>Cisco NetAcad · Dec 2026</span></li>
-          </ul>
-        </div>
-
-        <div class="road">
-          <p class="tag">03 · the sky road</p>
-          <h3>Data and what is above us</h3>
-          <ul>
-            <li><a href="https://github.com/user-attachments/assets/0447571b-2392-45b4-93f5-936073347654" target="_blank" rel="noopener">Fundamentals of Remote Sensing</a> <span>NASA ARSET · Dec 2026</span></li>
-            <li><a href="https://github.com/user-attachments/assets/6993989a-c170-4a14-a52f-4190f1cbabef" target="_blank" rel="noopener">Elements of AI</a> <span>University of Helsinki · Dec 2026</span></li>
-            <li><a href="https://github.com/user-attachments/assets/c4790a13-46ae-46ef-8a19-a7f9b7ebb4f9" target="_blank" rel="noopener">Data Science &amp; Analytics</a> <span>HP LIFE · Dec 2026</span></li>
-          </ul>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <section id="work">
-    <div class="wrap">
-      <p class="lab">Selected work</p>
-      <h2>Two things that run, <em>both open source.</em></h2>
-      <p class="lead">Nothing here is a mock-up. Both are open in a new tab and both work offline on a phone.</p>
-
-      <div class="cards">
-        <div class="card">
-          <p class="num">01</p>
-          <h3>Full Body Hypertrophy Program</h3>
-          <p>A three-day full-body training program with a macro calculator, written in English, Arabic, Spanish and German. One HTML file: no server, no account, no dependencies.</p>
-          <div class="tags"><i>HTML</i><i>JavaScript</i><i>Offline</i></div>
-          <div class="links">
-            <a href="https://abdoaldoushy2009.github.io/fullbody-hypertrophy-program/" target="_blank" rel="noopener">Open the app ↗</a>
-            <a href="https://github.com/abdoaldoushy2009/fullbody-hypertrophy-program" target="_blank" rel="noopener">Source</a>
-          </div>
-        </div>
-
-        <div class="card">
-          <p class="num">02</p>
-          <h3>Flash-Deutsch</h3>
-          <p>A German–Arabic vocabulary game: a word appears, you type the translation, and it keeps score and lives across rounds. It reads words aloud, remembers a leaderboard, and takes words you add yourself.</p>
-          <div class="tags"><i>JavaScript</i><i>Arabic RTL</i><i>Speech</i></div>
-          <div class="links">
-            <a href="https://abdoaldoushy2009.github.io/Flash-Deutsch/" target="_blank" rel="noopener">Play it ↗</a>
-            <a href="https://github.com/abdoaldoushy2009/Flash-Deutsch" target="_blank" rel="noopener">Source</a>
-          </div>
-        </div>
+      <div class="cta">
+        <a class="btn" href="mailto:abdoaldoushy@gmail.com">راسلني</a>
+        <a class="plain" href="https://github.com/abdoaldoushy2009" target="_blank" rel="noopener">GitHub</a>
+        <a class="plain" href="https://www.linkedin.com/in/abdalrahman-aldoushy-5b1a47333" target="_blank" rel="noopener">LinkedIn</a>
       </div>
 
-      <p class="lead" style="margin-top:18px">This page is the third thing: hand-written, one stylesheet, no framework, no build step.</p>
-    </div>
-  </section>
-
-  <section id="about">
-    <div class="wrap">
-      <p class="lab">About</p>
-      <h2>Who is behind <em>the film.</em></h2>
-      <p class="lead">I am 17, in grade 10 at a language school in Assiut, and most of my free time goes into courses that teach me how software is made: CS50x, freeCodeCamp's Responsive Web Design, Foundational C#, and now JavaScript, C# and the basics of data science.</p>
-      <p class="lead">What I can show is the work behind that: the courses I finished, the code on GitHub, and the habit of finishing what I start. Chess taught me most of it — long games, slow positions, no shortcuts.</p>
-
-      <dl class="facts">
-        <div><dt>Studying</dt><dd>Grade 10, American diploma</dd></div>
-        <div><dt>Finished</dt><dd>CS50x, Harvard</dd></div>
-        <div><dt>Certificates</dt><dd>14, 2025–2026</dd></div>
-        <div><dt>Chess</dt><dd>ald0ushy, mostly rapid</dd></div>
+      <dl class="stats">
+        <div><dt>شهادة مجانية</dt><dd>١٤</dd></div>
+        <div><dt>تطبيق منشور</dt><dd>٢</dd></div>
+        <div><dt>نقلة Brilliant</dt><dd>٩</dd></div>
       </dl>
+
+      <p class="hint">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v14m0 0l-5-5m5 5l5-5"/></svg>
+        مرّر لأسفل: أربع لوحات، في كل واحدة شيء صنعته.
+      </p>
+    </div>
+  </section>
+
+  <section class="board" id="work" style="--n:4" aria-labelledby="board-h">
+    <div class="board-sticky">
+      <div class="wrap">
+        <div class="board-panel">
+          <div class="board-top">
+            <h2 id="board-h">لوحة الشغل</h2>
+            <p class="meta" dir="ltr"><b id="cur">01</b><span>/</span><span>04</span></p>
+          </div>
+
+          <div class="board-body">
+
+            <article class="slide" data-on>
+              <p class="kicker">تطبيق ويب · ٢٠٢٦</p>
+              <div class="screen">
+                <img src="assets/hypertrophy.webp" width="1200" height="750" alt="شاشة برنامج Full Body Hypertrophy Program" loading="eager" decoding="async">
+              </div>
+              <h3>Full Body Hypertrophy Program</h3>
+              <p>برنامج تدريب لثلاثة أيام في الأسبوع، مع حاسبة سعرات وماكروز، بأربع لغات: العربية والإنجليزية والإسبانية والألمانية. ملف HTML واحد، بلا سيرفر وبلا حساب، ويعمل دون إنترنت.</p>
+              <p class="links">
+                <a href="https://abdoaldoushy2009.github.io/fullbody-hypertrophy-program/" target="_blank" rel="noopener">افتح التطبيق<span class="arr"> ↗</span></a>
+                <a href="https://github.com/abdoaldoushy2009/fullbody-hypertrophy-program" target="_blank" rel="noopener">الكود على GitHub</a>
+              </p>
+            </article>
+
+            <article class="slide">
+              <p class="kicker">لعبة ويب · ٢٠٢٦</p>
+              <div class="screen">
+                <img src="assets/flash-deutsch.webp" width="1200" height="750" alt="شاشة لعبة Flash-Deutsch" loading="lazy" decoding="async">
+              </div>
+              <h3>Flash-Deutsch</h3>
+              <p>لعبة مفردات بين الألمانية والعربية: تظهر الكلمة، تكتب ترجمتها، وتحسب الجولة نقاطها. تنطق الكلمات، وتتذكّر لوحة المتصدرين، وتقبل كلمات تضيفها بنفسك.</p>
+              <p class="links">
+                <a href="https://abdoaldoushy2009.github.io/Flash-Deutsch/" target="_blank" rel="noopener">العبها<span class="arr"> ↗</span></a>
+                <a href="https://github.com/abdoaldoushy2009/Flash-Deutsch" target="_blank" rel="noopener">الكود على GitHub</a>
+              </p>
+            </article>
+
+            <article class="slide">
+              <p class="kicker">الشهادات · ٢٠٢٥ – ٢٠٢٦</p>
+              <h3>أربع عشرة شهادة، كلها مجانية</h3>
+              <p>من مارس ٢٠٢٥ إلى ديسمبر ٢٠٢٦. اضغط أي شهادة لتفتح صورتها كاملة.</p>
+              <div class="wall">
+                <a href="https://github.com/user-attachments/assets/93959a6b-396b-4a8b-b0a3-9211b50c09af" target="_blank" rel="noopener" aria-label="شهادة Git &amp; GitHub من Almdrasa، ديسمبر ٢٠٢٦"><img src="https://github.com/user-attachments/assets/93959a6b-396b-4a8b-b0a3-9211b50c09af" alt="شهادة Git &amp; GitHub من Almdrasa" loading="lazy" decoding="async"></a>
+                <a href="https://github.com/user-attachments/assets/ff64cc9e-b9a3-467a-8289-802c56b1cedc" target="_blank" rel="noopener" aria-label="شهادة Introduction to Networking من NVIDIA، ديسمبر ٢٠٢٦"><img src="https://github.com/user-attachments/assets/ff64cc9e-b9a3-467a-8289-802c56b1cedc" alt="شهادة Introduction to Networking من NVIDIA" loading="lazy" decoding="async"></a>
+                <a href="https://github.com/user-attachments/assets/0a1f09b8-74a4-4451-9ed2-180db3337e0d" target="_blank" rel="noopener" aria-label="شهادة Introduction to Data Science من Cisco NetAcad، ديسمبر ٢٠٢٦"><img src="https://github.com/user-attachments/assets/0a1f09b8-74a4-4451-9ed2-180db3337e0d" alt="شهادة Introduction to Data Science من Cisco NetAcad" loading="lazy" decoding="async"></a>
+                <a href="https://github.com/user-attachments/assets/0447571b-2392-45b4-93f5-936073347654" target="_blank" rel="noopener" aria-label="شهادة Fundamentals of Remote Sensing من NASA ARSET، ديسمبر ٢٠٢٦"><img src="https://github.com/user-attachments/assets/0447571b-2392-45b4-93f5-936073347654" alt="شهادة Fundamentals of Remote Sensing من NASA ARSET" loading="lazy" decoding="async"></a>
+                <a href="https://github.com/user-attachments/assets/6993989a-c170-4a14-a52f-4190f1cbabef" target="_blank" rel="noopener" aria-label="شهادة Elements of AI من جامعة هلسنكي، ديسمبر ٢٠٢٦"><img src="https://github.com/user-attachments/assets/6993989a-c170-4a14-a52f-4190f1cbabef" alt="شهادة Elements of AI من جامعة هلسنكي" loading="lazy" decoding="async"></a>
+                <a href="https://github.com/user-attachments/assets/c4790a13-46ae-46ef-8a19-a7f9b7ebb4f9" target="_blank" rel="noopener" aria-label="شهادة Data Science &amp; Analytics من HP LIFE، ديسمبر ٢٠٢٦"><img src="https://github.com/user-attachments/assets/c4790a13-46ae-46ef-8a19-a7f9b7ebb4f9" alt="شهادة Data Science &amp; Analytics من HP LIFE" loading="lazy" decoding="async"></a>
+                <a href="https://github.com/user-attachments/assets/c3ba0940-b120-4141-8259-5fa80edb1252" target="_blank" rel="noopener" aria-label="شهادة Claude 101 من Anthropic، أكتوبر ٢٠٢٦"><img src="https://github.com/user-attachments/assets/c3ba0940-b120-4141-8259-5fa80edb1252" alt="شهادة Claude 101 من Anthropic" loading="lazy" decoding="async"></a>
+                <a href="https://github.com/user-attachments/assets/344e10b9-82b5-4800-b9bd-a057a8d04faa" target="_blank" rel="noopener" aria-label="شهادة Claude Code 101 من Anthropic، أكتوبر ٢٠٢٦"><img src="https://github.com/user-attachments/assets/344e10b9-82b5-4800-b9bd-a057a8d04faa" alt="شهادة Claude Code 101 من Anthropic" loading="lazy" decoding="async"></a>
+                <a href="https://github.com/user-attachments/assets/77ac4656-e018-403b-b151-51198b3247e3" target="_blank" rel="noopener" aria-label="شهادة Claude Platform 101 من Anthropic، أكتوبر ٢٠٢٦"><img src="https://github.com/user-attachments/assets/77ac4656-e018-403b-b151-51198b3247e3" alt="شهادة Claude Platform 101 من Anthropic" loading="lazy" decoding="async"></a>
+                <a href="https://github.com/user-attachments/assets/f0379eeb-20cd-47d6-a7ac-ffd009c2335f" target="_blank" rel="noopener" aria-label="شهادة Claude Code in Action من Anthropic، أكتوبر ٢٠٢٦"><img src="https://github.com/user-attachments/assets/f0379eeb-20cd-47d6-a7ac-ffd009c2335f" alt="شهادة Claude Code in Action من Anthropic" loading="lazy" decoding="async"></a>
+                <a href="https://github.com/user-attachments/assets/d0ef5745-6556-411a-a781-c748c4a9ab24" target="_blank" rel="noopener" aria-label="شهادة Introduction to Claude Cowork من Anthropic، أكتوبر ٢٠٢٦"><img src="https://github.com/user-attachments/assets/d0ef5745-6556-411a-a781-c748c4a9ab24" alt="شهادة Introduction to Claude Cowork من Anthropic" loading="lazy" decoding="async"></a>
+                <a href="https://github.com/user-attachments/assets/b3f94e0d-6c97-44a6-a0f1-64123822b539" target="_blank" rel="noopener" aria-label="شهادة Foundational C# with Microsoft من freeCodeCamp، أكتوبر ٢٠٢٥"><img src="https://github.com/user-attachments/assets/b3f94e0d-6c97-44a6-a0f1-64123822b539" alt="شهادة Foundational C# with Microsoft من freeCodeCamp" loading="lazy" decoding="async"></a>
+                <a href="https://github.com/user-attachments/assets/78bcdfbc-8cb8-4be5-bfe7-15b80df99fba" target="_blank" rel="noopener" aria-label="شهادة Responsive Web Design من freeCodeCamp، مارس ٢٠٢٥"><img src="https://github.com/user-attachments/assets/78bcdfbc-8cb8-4be5-bfe7-15b80df99fba" alt="شهادة Responsive Web Design من freeCodeCamp" loading="lazy" decoding="async"></a>
+                <a href="https://github.com/user-attachments/assets/95ace6cc-04e0-4c24-8f78-7d791949880d" target="_blank" rel="noopener" aria-label="شهادة CS50x من جامعة هارفارد، ٢٠٢٥"><img src="https://github.com/user-attachments/assets/95ace6cc-04e0-4c24-8f78-7d791949880d" alt="شهادة CS50x من جامعة هارفارد" loading="lazy" decoding="async"></a>
+              </div>
+              <p class="issuers">Harvard · freeCodeCamp · Anthropic · NVIDIA · NASA · Cisco · HP LIFE · University of Helsinki · Almdrasa</p>
+            </article>
+
+            <article class="slide">
+              <p class="kicker">الشطرنج</p>
+              <div class="chess">
+                <h3>تسع نقلات Brilliant</h3>
+                <div class="marks" aria-hidden="true"><span>!!</span><span>!!</span><span>!!</span><span>!!</span><span>!!</span><span>!!</span><span>!!</span><span>!!</span><span>!!</span></div>
+                <p>ألعب على chess.com باسم <span class="ltr">ald0ushy</span>، وأغلب لعبي <span class="ltr">Rapid</span>. المباريات الطويلة والمراكز الهادية هي ما يعلّمني أكثر من أي شيء آخر.</p>
+                <p class="links"><a href="https://www.chess.com/member/ald0ushy" target="_blank" rel="noopener">الحساب على chess.com<span class="arr"> ↗</span></a></p>
+              </div>
+            </article>
+
+          </div>
+
+          <div class="progress" aria-hidden="true"><i id="bar"></i></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="about">
+    <div class="wrap sec-grid">
+      <p class="rail"><b>01</b><span>عني</span></p>
+      <div class="about">
+        <div>
+          <h2 class="h">طالب في الصف العاشر، وأتعلّم بالتنفيذ.</h2>
+          <p>أنا في الصف العاشر بمدرسة أسيوط الرسمية المتميزة للغات. تعلّمت البرمجة بنفسي من كورسات مجانية، والتطبيقان في اللوحة أعلاه هما المكان الذي اكتشفت فيه ما فهمته فعلًا وما لم أفهمه.</p>
+          <p>خارج الكود ألعب الشطرنج على chess.com، وأفتخر بتسع نقلات <span class="ltr">Brilliant</span>. حصلت على المركز الأول في معرض العلوم بمحافظة أسيوط، وعندي شهادتان في الروبوتيكس من <span class="ltr">Egypt Makes Electronics</span>.</p>
+
+          <dl class="facts">
+            <div><dt>الدراسة</dt><dd>الصف العاشر، أسيوط</dd></div>
+            <div><dt>الشهادات</dt><dd>١٤، بين ٢٠٢٥ و٢٠٢٦</dd></div>
+            <div><dt>اللغات البرمجية</dt><dd><span class="ltr">JavaScript · C# · HTML</span></dd></div>
+            <div><dt>الشطرنج</dt><dd><span class="ltr">ald0ushy</span></dd></div>
+          </dl>
+        </div>
+        <img class="face" src="assets/portrait.webp" width="640" height="640" alt="صورة عبدالرحمن مهدي" loading="lazy" decoding="async">
+      </div>
     </div>
   </section>
 
   <section class="contact" id="contact">
     <div class="wrap">
-      <p class="lab">Contact</p>
-      <h2>Open to internships <em>and junior work.</em></h2>
-      <p class="lead">abdoaldoushy@gmail.com — I answer everything.</p>
+      <h2>تواصل</h2>
+      <a class="mail ltr" href="mailto:abdoaldoushy@gmail.com">abdoaldoushy@gmail.com</a>
+      <p class="note">أرد على كل رسالة.</p>
       <div class="row">
-        <a class="btn" href="mailto:abdoaldoushy@gmail.com">Email me</a>
-        <a class="btn ghost" href="https://github.com/abdoaldoushy2009" target="_blank" rel="noopener">GitHub</a>
-        <a class="btn ghost" href="https://www.linkedin.com/in/abdalrahman-aldoushy-5b1a47333" target="_blank" rel="noopener">LinkedIn</a>
-        <a class="btn ghost" href="https://www.chess.com/member/ald0ushy" target="_blank" rel="noopener">chess.com</a>
+        <a class="plain ltr" href="https://github.com/abdoaldoushy2009" target="_blank" rel="noopener">github.com/abdoaldoushy2009</a>
+        <a class="plain" href="https://www.linkedin.com/in/abdalrahman-aldoushy-5b1a47333" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="plain ltr" href="https://www.chess.com/member/ald0ushy" target="_blank" rel="noopener">chess.com/ald0ushy</a>
       </div>
     </div>
   </section>
@@ -318,45 +368,74 @@
 
 <footer class="foot">
   <div class="wrap">
-    <span>Assiut, Egypt · 2026</span>
-    <span>Hand-written HTML and CSS · no framework</span>
+    <span>أسيوط، مصر · ٢٠٢٦</span>
+    <span>HTML وCSS مكتوبان يدويًا، بلا أي <span class="ltr">framework</span></span>
   </div>
 </footer>
 
 <script>
 (function(){
-  var v = document.getElementById('film');
-  var cover = document.getElementById('cover');
-  var replay = document.getElementById('replay');
-  if (!v || !cover || !replay) return;
+  var root = document.documentElement;
+  root.classList.add('js');
 
-  function start(){
-    cover.hidden = true;
-    var p = v.play();
-    if (p && p.catch) p.catch(function(){ cover.hidden = false; });
+  // gentle reveal for the plain sections
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var revealables = [].slice.call(document.querySelectorAll('.reveal'));
+  if (!reduce && 'IntersectionObserver' in window && revealables.length) {
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -6% 0px', threshold: 0.08 });
+    revealables.forEach(function(el){ io.observe(el); });
   }
-  function label(t){ replay.textContent = t; }
-  function reset(){
-    try { v.pause(); v.currentTime = 0; } catch (e) {}
-    cover.hidden = false;
-    label('Play the film');
+
+  var board = document.querySelector('.board');
+  if (!board) return;
+
+  var slides = [].slice.call(board.querySelectorAll('.slide'));
+  var cur = document.getElementById('cur');
+  var bar = document.getElementById('bar');
+  var panel = board.querySelector('.board-panel');
+  var n = slides.length;
+  if (!n) return;
+
+  // Reduced motion, or a browser without the needed APIs: leave the board as a plain stack.
+  if (reduce || !window.requestAnimationFrame || !panel) {
+    root.classList.add('board-static');
+    return;
   }
-  cover.addEventListener('click', start);
-  replay.addEventListener('click', function(){
-    if (v.paused) {
-      if (v.ended) { reset(); }
-      start();
-    } else {
-      v.pause();
+
+  root.classList.add('board-on');
+  var idx = -1, ticking = false;
+
+  function pad(v){ return (v < 10 ? '0' : '') + v; }
+
+  var sticky = board.querySelector('.board-sticky');
+
+  function update(){
+    var top = board.getBoundingClientRect().top + window.pageYOffset;
+    var slack = Math.round(window.innerHeight * 0.35);
+    var travel = board.offsetHeight - (sticky ? sticky.offsetHeight : window.innerHeight) - slack;
+    var p = travel > 0 ? (window.pageYOffset - top) / travel : 0;
+    p = Math.max(0, Math.min(1, p));
+    var i = Math.min(n - 1, Math.round(p * (n - 1)));
+    if (i !== idx) {
+      idx = i;
+      slides.forEach(function(s, k){ if (k === i) { s.setAttribute('data-on',''); } else { s.removeAttribute('data-on'); } });
+      if (cur) cur.textContent = pad(i + 1);
     }
-  });
-  v.addEventListener('ended', function(){
-    cover.hidden = false;
-    label('Play it again');
-  });
-  v.addEventListener('play', function(){ cover.hidden = true; label('Pause'); });
-  v.addEventListener('pause', function(){ if (!v.ended) label('Resume'); });
-  label('Play the film');
+    if (bar) bar.style.setProperty('--p', p.toFixed(4));
+  }
+
+  function onScroll(){
+    if (ticking) return;
+    ticking = true;
+    window.requestAnimationFrame(function(){ update(); ticking = false; });
+  }
+
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  window.addEventListener('orientationchange', onScroll);
+  update();
 })();
 </script>
 </body>
